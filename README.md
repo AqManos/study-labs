@@ -37,10 +37,13 @@
 │   │   ├── report/
 │   │   ├── diagrams/
 │   │   └── src/
-│   └── lab-03/
+│   ├── lab-03/
+│   │   ├── README.md
+│   │   ├── src/
+│   │   └── data/
+│   └── lab-04/
 │       ├── README.md
-│       ├── src/
-│       └── data/
+│       └── tests/
 ├── homework/                  # домашние задания (сдаются через PR)
 │   └── README.md
 └── .github/
@@ -57,6 +60,7 @@
 | ЛР1 | [`labs/lab-01`](labs/lab-01)   | _тема_   | _ссылка_ |  |
 | ЛР2 | [`labs/lab-02`](labs/lab-02)   | _тема_   | _ссылка_ |  |
 | ЛР3 | [`labs/lab-03`](labs/lab-03)   | Дневник тренировок | [README](labs/lab-03/README.md) |  |
+| ЛР4 | [`labs/lab-04`](labs/lab-04)   | Тесты к ЛР3 | [README](labs/lab-04/README.md) |  |
 
 
 ## Как оформить лабораторную
